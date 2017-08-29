@@ -57,7 +57,7 @@ if (matcher.find())
 }
 ````
 
-Note that `group())` is indexed from 1, not 0. For reasons documented elsewhere, `group(0)` will return the whole matched string.
+Note that `group()` is indexed from 1, not 0. For reasons documented elsewhere, `group(0)` will return the whole matched string.
 
 ### Named groups
 
