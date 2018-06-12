@@ -39,7 +39,7 @@ All elements may be added to a group: see [Groups](Groups) for more details on t
 |`lowercaseHexDigit()`|Any hexadecimal digit (lowercase letters only)|`[a-f0-9]`|
 |`uppercaseHexDigit()`|Any hexadecimal digit (uppercase letters only)|`[A-F0-9]`|
 |`nonHexDigit()`|Any character that is *not* a hexadecimal digit|`[^a-fA-F0-9]`|
-|`anyCharacter()`|And character at all, including white space and control characters|`.`|
+|`anyCharacter()`|Any character at all, including white space and control characters|`.`|
 |`whitespace()`|Any white space character (space, tab, newline or carriage return)|`\s`|
 |`nonWhitespace()`|Any non-white space character (including control characters)|`\S`|
 |`wordCharacter()`|Any letter, decimal digit or underscore|`\w`|
