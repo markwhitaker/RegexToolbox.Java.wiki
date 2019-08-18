@@ -1,1 +1,1 @@
-[ ![Download](https://api.bintray.com/packages/markwhitaker/Maven/RegexToolbox/images/download.svg) ](https://bintray.com/markwhitaker/Maven/RegexToolbox/_latestVersion)
+[ ![Download](https://api.bintray.com/packages/markwhitaker/Maven/regextoolbox/images/download.svg) ](https://bintray.com/markwhitaker/Maven/regextoolbox/_latestVersion)
