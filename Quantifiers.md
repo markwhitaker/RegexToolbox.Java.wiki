@@ -37,7 +37,7 @@ Quantifiers can be passed into any element-matching method, or to `endGroup()` i
 |:---|:---|:---|
 |`zeroOrMore()`|Any number of occurrences of the element or group, including none at all.|`*`|
 |`oneOrMore()`|At least one occurrence of the element or group, but no maximum.|`+`|
-|`noneOrOne()`|Either zero or one occurrence of the element or group. For example, `.text("http").text("s", RegexQuantifier.noneOrOne())` will match both `"http"` and `"https"`.|`?`|
+|`zeroOrOne()`|Either zero or one occurrence of the element or group. For example, `.text("http").text("s", RegexQuantifier.zeroOrOne())` will match both `"http"` and `"https"`.|`?`|
 
 ## Methods
 
