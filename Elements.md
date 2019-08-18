@@ -49,8 +49,8 @@ All elements may be added to a group: see [Groups](Groups) for more details on t
 
 |Method|Matches|
 |:---|:---|
-|`text(string text)`|Any arbitrary text. If the string passed in contains reserved regex characters they will be escaped to avoid the regex doing unexpected things. For example, if you pass the string `":)"`, it will be escaped to `":\)"`.|
-|`regexText(string text)`|Raw regex text. Reserved regex characters are *not* escaped, so this is only for tinkerers who know what they're doing.|
+|`text(String text)`|Any arbitrary text. If the string passed in contains reserved regex characters they will be escaped to avoid the regex doing unexpected things. For example, if you pass the string `":)"`, it will be escaped to `":\)"`.|
+|`regexText(String text)`|Raw regex text. Reserved regex characters are *not* escaped, so this is only for tinkerers who know what they're doing.|
 |`anyCharacterFrom(String characters)`|Any of the characters in the supplied string. For example, `anyCharacterFrom("abc")` will match `"a"`, `"b"` or `"c"`.|
 |`anyCharacterExcept(String characters)`|Any characters *not* in the supplied string (including white space and control characters). For example, `anyCharacterExcept("abc")` will match `"1"`, `"d"` or `"&"` but not `"a"`.|
 |`anyOf(String[] strings)`|Any of the strings supplied, in their entirety. For example, `anyOf(new String[]{"Mr", "Mrs", "Ms"})` will match `"Mr"`, `"Mrs"` or `"Ms"` but not `"M"`.|

@@ -53,7 +53,7 @@ We can then extract the first name from a successful match like this:
 Matcher matcher = regex.matcher(inputString)
 if (matcher.find())
 {
-    var firstName = matcher.group(1);
+    String firstName = matcher.group(1);
 }
 ````
 
@@ -79,7 +79,7 @@ Pattern regex = new RegexBuilder()
 Matcher matcher = regex.matcher(inputString)
 if (matcher.find())
 {
-    var firstName = matcher.group("firstName");
+    String firstName = matcher.group("firstName");
 }
 ````
 
@@ -102,8 +102,8 @@ Pattern regex = new RegexBuilder()
 Matcher matcher = regex.Match("sorry Dave, I can't do that");
 if (matcher.find())
 {
-    var name = matcher.group(1);     // "Dave"
-    var initial = matcher.group(2);  // "D"
+    String name = matcher.group(1);     // "Dave"
+    String initial = matcher.group(2);  // "D"
 }
 ````
 

@@ -15,16 +15,16 @@ With `RegexBuilder` you do this by passing a `RegexQuantifier` object to an elem
 
 ````java
 Pattern regex = new RegexBuilder()
-                .digit(RegexQuantifier.oneOrMore())
-                .buildRegex();
+    .digit(RegexQuantifier.oneOrMore())
+    .buildRegex();
 ````
 
 will give us a regex that matches one or more consecutive digits, and:
 
 ````java
 Pattern regex = new RegexBuilder()
-                .letter(RegexQuantifier.atLeast(5))
-                .buildRegex();
+    .letter(RegexQuantifier.atLeast(5))
+    .buildRegex();
 ````
 
 will give us a regex matching at least 5 consecutive letters.
