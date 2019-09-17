@@ -34,11 +34,11 @@ All elements may be added to a group: see [Groups](Groups) for more details on t
 |`digit()`|Any decimal digit (0, 1, 2, 3, 4, 5, 6, 7, 8, 9)|`[0-9]`|
 |`nonDigit()`|Any character that is not a decimal digit (including white space and control characters)|`[^0-9]`|
 |`letterOrDigit()`|Any Unicode letter (uppercase or lowercase) or digit|`[\p{L}0-9]`|
-|`nonLetterOrDigit()`|Any character that is *not* a Unicode letter or digit (including white space and control characters)|`[^\p{L}0-9]`|
+|`nonLetterOrDigit()`|Any character that is not a Unicode letter or digit (including white space and control characters)|`[^\p{L}0-9]`|
 |`hexDigit()`|Any hexadecimal digit (uppercase or lowercase letters)|`[a-fA-F0-9]`|
 |`lowercaseHexDigit()`|Any hexadecimal digit (lowercase letters only)|`[a-f0-9]`|
 |`uppercaseHexDigit()`|Any hexadecimal digit (uppercase letters only)|`[A-F0-9]`|
-|`nonHexDigit()`|Any character that is *not* a hexadecimal digit|`[^a-fA-F0-9]`|
+|`nonHexDigit()`|Any character that is not a hexadecimal digit|`[^a-fA-F0-9]`|
 |`anyCharacter()`|Any character at all, including white space and control characters|`.`|
 |`whitespace()`|Any white space character (space, tab, newline or carriage return)|`\s`|
 |`nonWhitespace()`|Any non-white space character (including control characters)|`\S`|
