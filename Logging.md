@@ -44,8 +44,6 @@ Pattern regex = new RegexBuilder()
     // etc.
 ```
 
-Just make sure you call `addLogger()` at the top of your `RegexBuilder` pipeline to get log output as shown below.
-
 ## Example
 
 ```java
