@@ -70,7 +70,7 @@ RegexBuilder: buildRegex(): \bRegex(?:Builder|Toolbox)\b
 
 ## Specifying a custom prefix
 
-If you'd prefer a different prefix instead of `RegexBuilder` you can specify that as an extra argument to either version of `addLogger`:
+If you'd prefer a different prefix instead of `RegexBuilder` you can specify that as an extra argument to `addLogger()`:
 
 ```java
 Pattern regex = new RegexBuilder()
