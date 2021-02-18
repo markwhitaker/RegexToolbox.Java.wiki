@@ -55,4 +55,3 @@ The current features of `RegexBuilder` are described in the following pages:
  - [Elements](Elements). These are the building blocks that we make regexes from: things like letters, numbers, whitespace and so on.
  - [Quantifiers](Quantifiers). These are used to match multiple occurrences of an element in a regex.
  - [Groups](Groups). These are used either a) to bunch together a set of elements so you can apply quantifiers to the whole lot, or b) to "remember" part of a regex so you can extract it from the match later. Or both of the above.
- - [Logging](Logging). See what's going on under the hood!
