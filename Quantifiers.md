@@ -1,7 +1,6 @@
 ## Contents
 
  - [Overview](#overview)
- - [Properties](#properties)
  - [Methods](#methods)
 
 ## Overview
@@ -31,18 +30,13 @@ will give us a regex matching at least 5 consecutive letters.
 
 Quantifiers can be passed into any element-matching method, or to `endGroup()` in which case they apply to the whole group. They are specified using the static methods of the `RegexQuantifier` class.
 
-## Properties
+## Methods
 
 |Quantifier|Matches|Raw regex equivalent|
 |:---|:---|:---|
 |`zeroOrMore()`|Any number of occurrences of the element or group, including none at all.|`*`|
 |`oneOrMore()`|At least one occurrence of the element or group, but no maximum.|`+`|
 |`zeroOrOne()`|Either zero or one occurrence of the element or group. For example, `.text("http").text("s", RegexQuantifier.zeroOrOne())` will match both `"http"` and `"https"`.|`?`|
-
-## Methods
-
-|Quantifier|Matches|Raw regex equivalent|
-|:---|:---|:---|
 |`exactly(int times)`|Exactly the specified number of occurrences of the element or group.|`{x}`|
 |`atLeast(int minimum)`|At least the specified minimum number of occurrences of the element or group.|`{x,}`|
 |`noMoreThan(int maximum)`|No more than the specified maximum number of occurrences of the element or group.|`{0,x}`|
